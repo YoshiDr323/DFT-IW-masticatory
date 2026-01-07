@@ -1,5 +1,7 @@
 # DFT IW Stimulation – Masticatory Function (Data & Code)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18176543.svg)](https://doi.org/10.5281/zenodo.18176543)
+
 This repository contains **de-identified** data and code for the randomized crossover study:
 
 *Interferential current stimulation during dental facial treatment improves masticatory function*.
